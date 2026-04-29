@@ -29,3 +29,21 @@ hs_err_pid*
 replay_pid*
 
 node_modules/*
+
+# build
+target/
+
+# eclipse
+.metadata
+.classpath
+.project
+.settings/
+
+# logs
+*.log
+
+# env
+.env
+
+# OS
+.DS_Store
